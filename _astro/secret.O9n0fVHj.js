@@ -1,0 +1,1 @@
+const t="wd-star-found",a="wd:star-cast";function r(){try{return localStorage.getItem(t)==="1"}catch{return!1}}function e(){try{localStorage.setItem(t,"1")}catch{}window.dispatchEvent(new CustomEvent(a))}export{a as S,r as i,e as r};
